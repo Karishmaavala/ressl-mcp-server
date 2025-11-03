@@ -1,0 +1,4 @@
+Hello this is a test file
+The keyword MCP appears here
+Searching for a keyword should work
+MCP is powerful
